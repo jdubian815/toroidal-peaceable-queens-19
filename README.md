@@ -1,5 +1,7 @@
 # Toroidal peaceable queens on the 19 × 19 board
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24943980.svg)](https://doi.org/10.5281/zenodo.24943980)
+
 The maximum is **32 queens per color**. On the board `(Z/19Z)^2`, no opposite-color pair may share a row, column, or either modular diagonal. [Proof of the reduction and exhaustive decision](PROOF.md) · [32-per-color witness](results/cycle4/t33-lower.json)
 
 The witness passes all 1,024 opposite-color pair checks. Two C++20 implementations exclude 33 queens per color over the same 5,753,948 symmetry-reduced roots:
@@ -13,9 +15,15 @@ The [branch-and-bound audit](results/audit/t33.json) and [Gray-code audit](resul
 
 This research was conducted with AI assistance. The code, witness and ledgers are project-generated artifacts. The proof credits related work by reference.
 
+## Citation
+
+jdubian815. (2026). *Toroidal peaceable queens on the 19 × 19 board* (Version 1.0.0) [Software]. Zenodo. [10.5281/zenodo.24943980](https://doi.org/10.5281/zenodo.24943980)
+
+Machine-readable citation metadata is available in [CITATION.cff](CITATION.cff).
+
 ## Verify the saved results
 
-From the repository root, use Bash, Python 3.11+, GNU coreutils and a C++20 compiler on Linux.
+Run the following from the root of the extracted v1.0.0 archive. The checksum manifest covers the archived README. Use Bash, Python 3.11+, GNU coreutils and a C++20 compiler on Linux.
 
 ```bash
 set -euo pipefail

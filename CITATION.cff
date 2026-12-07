@@ -5,6 +5,7 @@ type: software
 authors:
   - family-names: "jdubian815"
 version: "1.0.0"
+doi: "10.5281/zenodo.24943980"
 license:
   - MIT
   - CC-BY-4.0
