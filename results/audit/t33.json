@@ -1,0 +1,16 @@
+{
+  "n": 19,
+  "target": 33,
+  "mode": "group",
+  "chunk": 100000,
+  "planned": 5753948,
+  "binary_sha256": "2167d697f8027cd1b48d7e5001b09862415a5f6d841062c0c4b4f823f6084600",
+  "completed_roots": 5753948,
+  "nodes": 250200568832,
+  "cpu_seconds": 18569.25,
+  "worker_wall_seconds": 18598.12,
+  "status": "infeasible",
+  "completed_intervals": 58,
+  "unfinished_intervals": 0,
+  "witnesses": 0
+}

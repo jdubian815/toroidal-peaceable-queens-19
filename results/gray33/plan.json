@@ -1,0 +1,17 @@
+{
+  "n": 19,
+  "target": 33,
+  "roots": 5753948,
+  "chunk": 10000,
+  "masks": 2930777260032,
+  "domain_sha256": "34ec46f7f6da6c17d21b6db91dc2a40292204b698a8175b0d456c99f85a7d9d6",
+  "binary_sha256": "89b109d658f807061ed33327c3f5aabfbd6538657e98bdc6aae901ba34ab4f91",
+  "source_sha256": "5a5fee8aca93131f39c888a083f4438d6db60c65a8c3215492c02917f39008bf",
+  "archive_sha256": "16c5e2e2186a6f554e184bc5bf3dfcc5f6efe91dedfb2332c10173bae3296392",
+  "flags": [
+    "-O3",
+    "-march=native",
+    "-std=c++20"
+  ],
+  "compiler": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
+}

@@ -1,0 +1,11 @@
+{
+  "start": 0,
+  "end": 100000,
+  "next": 100000,
+  "cpu": 0.1,
+  "nodes": 0,
+  "wall": 0.1,
+  "worker_modes": {
+    "group": 100000
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "n": 19,
+  "target": 33,
+  "mode": "group",
+  "chunk": 100000,
+  "planned": 5753948,
+  "binary_sha256": "2167d697f8027cd1b48d7e5001b09862415a5f6d841062c0c4b4f823f6084600"
+}
