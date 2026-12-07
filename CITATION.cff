@@ -1,0 +1,23 @@
+cff-version: "1.2.0"
+message: "If you use this software or its verification artifacts, please cite it using the metadata below."
+title: "Toroidal peaceable queens on the 19 × 19 board"
+type: software
+authors:
+  - family-names: "jdubian815"
+version: "1.0.0"
+license:
+  - MIT
+  - CC-BY-4.0
+repository-code: "https://github.com/jdubian815/toroidal-peaceable-queens-19"
+abstract: >-
+  Computational proof and reproducibility artifacts establishing that the maximum
+  is 32 queens per color on the 19 × 19 toroidal board. The release includes a
+  32-per-color witness, a proof of the reduction, C++20 search implementations,
+  saved results, and verification scripts with SHA-256 checksums. MIT applies to
+  the software. CC BY 4.0 applies to the proof, documentation, and verification
+  data. See LICENSING.md for the file-level scope.
+keywords:
+  - peaceable queens
+  - toroidal chessboard
+  - computational proof
+  - combinatorics
